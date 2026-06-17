@@ -39,7 +39,7 @@ A curious technologist exploring the ever-evolving world of software development
 
 ## Connect With Me
 
-- 💼 **LinkedIn:** [Parneet Kaur](https://www.linkedin.com/in/parneet-kaur)
+- 💼 **LinkedIn:** [Parneet Kaur](https://www.linkedin.com/in/parneet-kaur-810195360)
 - 🌐 **GitHub:** [@Sagooparneet](https://github.com/Sagooparneet)
 - 📧 **Let's collaborate on innovative projects and exchange ideas!**
 
