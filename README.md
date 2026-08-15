@@ -32,6 +32,10 @@ A curious technologist exploring the ever-evolving world of software development
 </p>
 
 <p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Sagooparneet&theme=dark&hide_border=true" alt="GitHub Streak Stats" />
+</p>
+
+<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sagooparneet&bg_color=0f0c29&color=67e8f9&line=2c5364&point=67e8f9&area=true&hide_border=true" alt="Contribution Graph" />
 </p>
 
