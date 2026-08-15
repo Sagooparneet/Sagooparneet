@@ -23,7 +23,6 @@ A curious technologist exploring the ever-evolving world of software development
 ---
 
 ## GitHub Stats
-*Note: These data visualization modules automatically update in real time based on my active version control contributions.*
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Sagooparneet&show_icons=true&hide_border=true&bg_color=0f0c29&title_color=67e8f9&icon_color=67e8f9&text_color=ffffff" alt="GitHub Stats" />
@@ -37,10 +36,11 @@ A curious technologist exploring the ever-evolving world of software development
   </a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sagooparneet&bg_color=0f0c29&color=67e8f9&line=2c5364&point=67e8f9&area=true&hide_border=true" alt="Contribution Graph" />
-</p>
+### ⭐ Bonus — Productive Time
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Sagooparneet&theme=github_dark&utcOffset=3" alt="Productive Time" />
+</p>
 ---
 
 ## Connect With Me
