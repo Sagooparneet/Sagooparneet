@@ -32,8 +32,8 @@ A curious technologist exploring the ever-evolving world of software development
 </p>
 
 <p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=Sagooparneet" alt="GitHub Streak Stats" />
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+    <img src="https://streak-stats.demolab.com?user=Sagooparneet" alt="GitHub Streak" />
   </a>
 </p>
 
